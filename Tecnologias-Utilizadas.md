@@ -209,6 +209,8 @@ Etapas do fluxo:
 
 A GitHub Wiki será utilizada para centralizar a documentação do NeoConsumo, incluindo:
 
+[![Minhas Habilidades](https://skillicons.dev/icons?i=git,github,python,php,docker,spotify,linux,windows,discord,github,instagram,git,figma,gmail,javascript,stackoverflow,java,redhat,c#)](https://skillicons.dev)
+
 - Visão geral;
 - Objetivos;
 - Escopo;
